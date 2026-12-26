@@ -42,7 +42,21 @@ structure: App.jsx is imported by main.jsx and main.jsx is imported by index.htm
 
   if any programer want to return without single tag i mean
   let say if you don't want the parent div then use empty tag
+
   <>
    <h1>Hello</h1>
    <h2>Hello</h2>
   </>
+
+# File structure
+  node_modules - all the dependencies and library are here 
+                 that is used in your project and help in server run
+
+  public - video, images, font files
+  src - assest/svg or icons
+        App.jsx,main.jsx,index.css
+  
+  .eslintrc.cjs - for coding rules
+
+  .gitingore - the file you don't want push on github
+  index.html - main render file, imports main.jsx
