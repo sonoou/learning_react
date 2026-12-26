@@ -1,16 +1,36 @@
-# React + Vite
+# 05. Components
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A component is a reusable function that returns JSX. Its name starts with a capital letter.
 
-Currently, two official plugins are available:
+## Making a Card
+```jsx
+const Card = () => {
+  const user = "Sonu"
+  const age = 89
+  return (
+    <div className="card">
+      <h1>Hi guys I am {user}</h1>
+      <h2>and I am {age} years old</h2>
+    </div>
+  )
+}
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+export default Card
+```
 
-## React Compiler
+## Using variables in JSX
+Write the variable inside curly braces: `{user}`, `{age}`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Reusing components
+`App.jsx` imports `Navbar` and `Card`, then uses them multiple times:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```jsx
+<>
+  <Navbar/>
+  <Navbar/>
+  <Card />
+  <Card />
+  <Card />
+  <Card />
+</>
+```

@@ -4,4 +4,3 @@
 
 # How to make card
 # How to use variable value in return value
-# What is props drilling
