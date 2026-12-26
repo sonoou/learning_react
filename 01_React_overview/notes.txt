@@ -1,0 +1,37 @@
+#####################
+## What is ReactJS ##
+#####################
+
+It is a Javascript library, Which is used to make UI(frontend)
+Made by Meta(Facebook)
+
+# Why ReactJS is created
+  so the problem with JS was, let say i'm using Facebook
+  and current number of unread messages is 3 and if i get another new message
+  so it should show 4 in message count, but my message is still showing 3, 
+  so to make it show the total message count i need reload the entire website
+  just for message section
+
+  ReactJS is create by Jordan Wallque
+
+# Prequisites JS Concepts
+  Basic - Variables, loops, conditional, data types,
+  Function - Arrow function, return statement
+  Arrays - working, methods,map,filter, reduce, for each, destructure
+  Object - how to use, object literal,
+  ES6 Feature - let,const, arrow function
+  Asyncronous JS - promises, fetch api, async, await
+
+# ReactJS is Libary OR Framework?
+  Library - use to give feature to particular website.
+            provides only one feature, full control
+            Eg. GSAP - for moving animation
+                Lenis - smooth scrolling
+                ReactJS - UI making 
+
+  Framework - provides everything in one, less control, 
+  
+            Eg. NextJS
+                Angular              
+   
+   

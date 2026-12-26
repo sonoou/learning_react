@@ -1,0 +1,19 @@
+################################
+## 03 Real DOM vs Virtual DOM ##
+################################
+
+# Real DOM
+   When create HTML tree like structure is called real DOM, Eg. let say we create
+   a site and in which when user clicks on a button, it changes text in h1 tag
+   and make appear that changes are done , complete website was reloaded,
+
+# Virtual DOM
+  React solve this problem, it creates a dupticate copy of real DOM
+  How many copies it depends on how you have written to code, 
+  so anyhting changes in virtual dom then it compares with real dom
+  and only chagned portion is reloaded in real dom.
+
+# JSX
+  JavaScript XML
+
+  HTML + JavaScript

@@ -1,0 +1,48 @@
+#####################
+## 04 What is vite ##
+#####################
+
+# Vite 
+  We use a bundler to create react folder or react project, which is vite, 
+  least setup for starting any project, and more
+
+# how create project with vite
+  npm create-react-app 
+  but it deprecated now, their developer says use react as a framework
+
+  so we will use 
+  npm create vite
+
+  hit enter it will ask for project name - 
+  select framework - react
+  select variant - javascript
+
+  so it will give project with public,src and some other files as well
+  but right you can not run this project
+
+  you need
+    cd project-name
+    npm install OR npm i 
+    npm run dev 
+
+ if everything is okay then your server will be in running stage, 
+ and you will see the localhost link
+
+structure: App.jsx is imported by main.jsx and main.jsx is imported by index.html 
+
+# Framgments
+  we can only return a single tag from JSX function,
+  but inside that single tag any number of tags can be kept, no limit
+
+  <div> 
+    <h1>hello</h1>
+    <h2>hello2</h2>
+    ...
+  </div>
+
+  if any programer want to return without single tag i mean
+  let say if you don't want the parent div then use empty tag
+  <>
+   <h1>Hello</h1>
+   <h2>Hello</h2>
+  </>
